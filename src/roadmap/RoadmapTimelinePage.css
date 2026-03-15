@@ -1,0 +1,324 @@
+.roadmap-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 24px 24px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1f2937;
+}
+
+.roadmap-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.roadmap-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.roadmap-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.filter-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.filter-select {
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  padding: 6px 10px;
+  font-size: 13px;
+  background-color: #ffffff;
+  min-width: 0;
+}
+
+.filter-select:disabled {
+  color: #9ca3af;
+  background-color: #f9fafb;
+}
+
+.priority-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-self: flex-end;
+}
+
+.legend-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.legend-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #111827;
+}
+
+.legend-p1 {
+  background-color: #fecaca;
+}
+
+.legend-p2 {
+  background-color: #fef3c7;
+}
+
+.legend-p3 {
+  background-color: #bfdbfe;
+}
+
+.roadmap-tip {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.tip-label {
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+.timeline-section {
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  padding: 8px 8px 12px;
+}
+
+.timeline-container {
+  height: 320px;
+}
+
+/* Style left group labels (e.g., "Task 1") */
+.timeline-container .vis-panel.vis-left .vis-label {
+  font-size: 11px;
+  color: #4b5563;
+}
+
+/* ===== Timeline axis styling (month/year blue pills) ===== */
+
+/* Remove default grid background and lines */
+.timeline-container .vis-time-axis,
+.timeline-container .vis-panel.vis-top,
+.timeline-container .vis-grid.vis-minor,
+.timeline-container .vis-grid.vis-major {
+  background-color: transparent;
+  border-color: transparent;
+}
+
+/* Month labels styled as blue rounded bars (minor labels "MMM") */
+.timeline-container .vis-time-axis .vis-text.vis-minor {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border-radius: 16px;
+  font-size: 11px;
+  font-weight: 600;
+  min-width: 72px;
+  transform: translateY(4px);
+}
+
+/* Year labels on a subtle separate row */
+.timeline-container .vis-time-axis .vis-text.vis-major {
+  font-size: 11px;
+  font-weight: 600;
+  color: #374151;
+  transform: translateY(0);
+}
+
+.selection-panel {
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  padding: 10px 12px;
+  background-color: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.selection-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.selection-title {
+  font-weight: 600;
+}
+
+.selection-priority {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.selection-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.selection-row.readonly {
+  color: #4b5563;
+}
+
+.selection-label {
+  width: 60px;
+  color: #6b7280;
+}
+
+.selection-input {
+  flex: 1;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+  padding: 4px 8px;
+  font-size: 13px;
+}
+
+.selection-value {
+  font-weight: 500;
+}
+
+.roadmap-footer {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.task-item {
+  border-radius: 4px !important;
+  border-width: 0 !important;
+  color: #111827 !important;
+}
+
+.task-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 12px;
+  padding: 2px 6px;
+  height: 24px;
+  box-sizing: border-box;
+}
+
+.task-handle {
+  width: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.task-handle-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.task-handle-dot {
+  width: 2px;
+  height: 2px;
+  border-radius: 999px;
+  background-color: #4b5563;
+}
+
+.task-label {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+}
+
+.task-label-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 4px;
+  flex-shrink: 0;
+}
+
+.task-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-icon-edit::before {
+  content: '✏️';
+  font-size: 10px;
+}
+
+.task-icon-dropdown::before {
+  content: '▾';
+  font-size: 11px;
+}
+
+.priority-p1 {
+  background-color: #fecaca;
+}
+
+.priority-p2 {
+  background-color: #fef3c7;
+}
+
+.priority-p3 {
+  background-color: #bfdbfe;
+}
+
+.task-tooltip {
+  font-size: 11px;
+}
+
+.task-tooltip-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
