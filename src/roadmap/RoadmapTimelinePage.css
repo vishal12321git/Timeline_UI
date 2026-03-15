@@ -224,6 +224,19 @@
   color: #111827 !important;
 }
 
+/* Override vis-timeline default gray so priority colors show */
+.timeline-container .vis-item.task-item.priority-p1 {
+  background-color: #fecaca !important;
+}
+
+.timeline-container .vis-item.task-item.priority-p2 {
+  background-color: #fef3c7 !important;
+}
+
+.timeline-container .vis-item.task-item.priority-p3 {
+  background-color: #bfdbfe !important;
+}
+
 .task-inner {
   display: flex;
   align-items: center;
